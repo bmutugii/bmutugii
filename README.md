@@ -1,8 +1,10 @@
 <div align="center">
 
-# Bramwel M.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0f051d,100:021b24&height=220&section=header&text=BRAMWEL%20M.&fontSize=64&fontColor=00ffcc&stroke=00ffcc&strokeWidth=1&desc=WONDER%20IS%20CLOSER%20THAN%20YOU%20THINK&descSize=16&descColor=ff007f&animation=fadeIn" width="100%" alt="Bramwel M. Cyberpunk Header" />
 
-**Backend & Full-Stack Engineer ·**
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FFCC&center=true&vCenter=true&width=600&lines=Backend+%26+Full-Stack+Engineer;Turning+%22what+if%3F%22+into+running+code;Systems+%C2%B7+Payments+%C2%B7+Product+Design" alt="Typing SVG" /></a>
+
+<br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bramwelm/)
 [![Email](https://img.shields.io/badge/Email-1F2328?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:mutugibramwel@gmail.com)
@@ -66,12 +68,12 @@ Glad you wandered over. I've been expecting you. I build backend services, payme
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bmutugii&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bmutugii&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top Languages" height="175" />
+<img src="https://github-stats-extended.vercel.app/api?username=bmutugii&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="175" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bmutugii&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top Languages" height="175" />
 
 <br />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=bmutugii&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=bmutugii&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak" />
 
 <br />
 
